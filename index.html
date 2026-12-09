@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Akash Gupta’s portfolio: web and Android projects, service delivery experience, and a growing focus on security operations.">
+<meta name="theme-color" content="#111729">
+<title>Akash Gupta | Software & Security Portfolio</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero .app-store-callout{margin:1rem 0 0;max-width:32ch;color:inherit;font-size:clamp(1.25rem,2.2vw,1.7rem);font-weight:750;line-height:1.3;letter-spacing:-.02em}
+.hero .app-store-button{min-height:3.65rem;padding:.8rem 1.45rem;font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800}
+.lab-group-heading{margin:1.75rem 0 1rem}
+.lab-grid h4{margin:.35rem 0 0;line-height:1.2;font-size:clamp(1.15rem,2vw,1.35rem)}
+.security .lab-grid .tag{margin:0;color:var(--peach)}
+.compact-skills{padding-block:clamp(1.5rem,4vw,2.5rem)}
+.compact-skills h2{font-size:clamp(1.55rem,3vw,2.1rem)}
+.compact-skills .sectionhead{margin-bottom:1rem}
+.skills-summary{margin:0;padding:1rem 1.25rem;display:grid;gap:.55rem;background:#1b2541;border:1px solid var(--border);border-radius:12px}
+.skills-summary div{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:.25rem .75rem}
+.skills-summary dt{font-weight:750}
+.skills-summary dd{margin:0;color:var(--muted)}
+@media(max-width:560px){.skills-summary div{grid-template-columns:1fr}.skills-summary{gap:.8rem}}
+.hero .intro,.hero .art{min-width:0}
+.hero #hello{font-size:clamp(2.25rem,5.5vw,4.85rem);line-height:1.12;letter-spacing:-.045em;overflow-wrap:anywhere}
+.hero .hero-role{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.65rem;row-gap:.15rem;margin:.65rem 0 1rem;font-weight:700;font-size:clamp(1rem,2.1vw,1.45rem);line-height:1.45}
+.hero .hero-role span{max-inline-size:100%;overflow-wrap:anywhere}
+@media(min-width:781px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+@media(max-width:580px){.hero #hello{font-size:clamp(2rem,9.5vw,3.4rem)}.hero .hero-role{flex-direction:column;align-items:flex-start}.hero .hero-role-separator{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" id="top"><div class="wrap top">
+<a class="brand" href="#top"><span class="monogram">AG</span><span>Akash Gupta</span></a>
+<nav aria-label="Main navigation"><a href="#work">Selected Work</a><a href="#experience">Experience</a><a href="#languages">Skills</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hello">
+<div class="intro">
+<p class="eyebrow"><span class="rule"></span>BENGALURU, INDIA</p>
+<h1 id="hello">Akash Gupta</h1>
+<p class="hero-role"><span>Software Developer</span> <span class="hero-role-separator" aria-hidden="true">|</span> <span>SOC Analyst in Training</span></p>
+<p class="lead">I’m Akash Gupta, a computer science graduate with experience building software for schools and coordinating telecom service delivery. I’m now preparing for an entry-level security operations role.</p>
+<div class="actions"><a class="button primary app-store-button" href="https://akash-app-store.vercel.app/#catalog">Akash App Store</a></div>
+<p class="app-store-callout">Browse my web apps, browser games, and Android downloads in the App Store.</p>
+<div class="actions"><a class="button secondary" href="https://github.com/aakashgupta2054">GitHub: @aakashgupta2054</a></div>
+</div>
+<div class="art" aria-hidden="true">
+<div class="art-top"><span>AKASH GUPTA</span><span>PORTFOLIO</span></div>
+<svg viewBox="0 0 420 350" preserveAspectRatio="xMidYMid meet">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#394360" stroke-width="1"/></pattern></defs>
+<rect x="14" y="14" width="392" height="320" rx="6" fill="url(#grid)"/>
+<path d="M87 81H331V274H87Z M87 114H331" fill="#1a223e" stroke="#8695d8" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="105" cy="98" r="3" fill="#f4b597"/><circle cx="118" cy="98" r="3" fill="#8695d8"/><circle cx="131" cy="98" r="3" fill="#8695d8"/>
+<path d="M177 151l-30 27 30 27m62-54 30 27-30 27m-21-63-20 72" fill="none" stroke="#f4b597" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 241h120m-120 13h74" stroke="#6777b5" stroke-width="3" stroke-linecap="round"/>
+<path d="M34 177h53m244 43h55M210 40v41m0 193v34" fill="none" stroke="#8695d8" stroke-width="1.5"/>
+<g fill="#f4b597"><circle cx="34" cy="177" r="4"/><circle cx="386" cy="220" r="4"/><circle cx="210" cy="40" r="4"/><circle cx="210" cy="308" r="4"/></g>
+</svg>
+<div class="art-bottom"><span>BUILD</span><span>OPERATE</span><span>DEFEND</span></div>
+</div>
+</section>
+<section class="work" id="work" aria-labelledby="work-title"><div class="wrap">
+<p class="eyebrow"><span class="rule"></span>SELECTED WORK</p>
+<div class="sectionhead"><h2 id="work-title">Professional project</h2></div>
+<div class="projects"><article class="project small school"><p class="tag">PROFESSIONAL PROJECT</p><h3>Karnataka School Management System</h3><p>At View My Records, I worked on student attendance, marks entry, report cards, PDF and Excel exports, and helpdesk features.</p><p class="stack">Python · Django · SQLite · jQuery</p></article></div>
+</div></section>
+<section class="wrap history" id="experience">
+<p class="eyebrow"><span class="rule"></span>BACKGROUND</p><h2>Experience &amp; education</h2>
+<div class="timeline">
+<article><p class="tag">FEB 2024 – AUG 2025</p><div><h3>Assistant Manager, Service Delivery Assurance</h3><p class="org">Reliance Jio Infocomm · Mysuru</p><p>Coordinated internet service installations and field engineer dispatch, handled escalations, and tracked work through closure.</p></div></article>
+<article><p class="tag">SEP 2023 – FEB 2024</p><div><h3>Software Engineer</h3><p class="org">View My Records · Bengaluru</p><p>Developed Django modules for school attendance, examinations, report cards, and helpdesk workflows.</p></div></article>
+<article><p class="tag">GRADUATED 2023</p><div><h3>B.Tech, Computer Science Engineering</h3><p class="org">Sanskriti University · Mathura, Uttar Pradesh</p></div></article>
+</div></section>
+<section class="work compact-skills" id="languages" aria-labelledby="languages-title"><div class="wrap">
+<p class="eyebrow"><span class="rule"></span>TECHNICAL SKILLS</p>
+<div class="sectionhead"><h2 id="languages-title">Tech Skills</h2></div>
+<dl class="skills-summary">
+<div><dt>Languages</dt><dd>Python · JavaScript · TypeScript · Kotlin · SQL</dd></div>
+<div><dt>Framework &amp; tools</dt><dd>Django · Django REST Framework · Android Studio · SQLite</dd></div>
+<div><dt>Web foundations</dt><dd>HTML · CSS</dd></div>
+</dl>
+</div></section>
+<section id="security" class="security" aria-labelledby="security-title"><div class="wrap">
+<p class="eyebrow"><span class="rule"></span>CYBERSECURITY</p>
+<div class="sectionhead"><h2 id="security-title">Cybersecurity labs &amp; learning</h2><p>I’m preparing for SOC Analyst L1 roles through hands-on work in isolated training environments and structured self-study.</p></div>
+<h3 class="lab-group-heading">Hands-on lab practice</h3>
+<div class="projects lab-grid"><article class="project small"><p class="tag">01 · HOME LAB</p><h4>Isolated Windows and Linux lab</h4><p>Built a host-only lab with Windows and Linux virtual machines, including Parrot OS and a deliberately vulnerable training VM. Practiced VM networking and Linux command-line troubleshooting.</p></article>
+<article class="project small"><p class="tag">02 · NETWORK DISCOVERY</p><h4>Service inventory and DNS troubleshooting</h4><p>Used Nmap in the lab to identify hosts, open ports, and exposed services, including OpenSSH. Practiced SNMP queries and diagnosed DNS resolver issues in Parrot OS.</p></article>
+<article class="project small"><p class="tag">03 · CONFIGURATION REVIEW</p><h4>Windows and network security checks</h4><p>Worked through exercises on identifying a domain controller, checking whether SMB signing is required, reviewing FTP authentication evidence, and recognizing insecure default permissions (CWE-276).</p></article>
+<article class="project small"><p class="tag">04 · LAB SETUP</p><h4>Containerized web security lab</h4><p>Pulled the OWASP Juice Shop training image on Parrot OS and worked on local Podman startup and port configuration. Also explored OpenVAS/Greenbone setup for vulnerability assessment.</p></article></div>
+<h3 class="lab-group-heading">Topics studied</h3>
+<div class="projects lab-grid"><article class="project small"><p class="tag">NETWORKING FUNDAMENTALS</p><h4>How traffic reaches its destination</h4><p>Studied OSI and TCP/IP, IPv4 and subnetting, MAC and ARP, DNS and DHCP, TCP and UDP, HTTP and HTTPS, and common ports. Reviewed routing, switching, NAT, VPNs, proxies, and firewalls.</p></article>
+<article class="project small"><p class="tag">SOC ANALYST L1 PREPARATION</p><h4>Triage and incident-response fundamentals</h4><p>Studied how analysts read logs, assess alerts, document evidence, and escalate incidents. Reviewed Windows and Linux triage concepts and practiced explaining networking fundamentals in interview-style questions.</p></article></div>
+</div></section>
+<section id="contact" class="wrap contact"><div><p class="eyebrow"><span class="rule"></span>CONTACT</p><h2>Let’s connect.</h2><p>Open to entry-level security operations roles and software opportunities.</p></div><div class="actions"><a class="button primary" href="mailto:aakashgupta2054@gmail.com">Email Akash</a></div></section>
+</main>
+<footer class="bar"><div class="wrap foot"><span>Akash Gupta · Bengaluru, India</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
